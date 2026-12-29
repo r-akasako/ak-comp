@@ -67,6 +67,8 @@ Mac 版は、自動検査で動作を確かめていますが、実際の Mac �
 
 ## ほかのソフト
 
+[AK Soft のホームページ](https://r-akasako.github.io/)で、全部のソフトをまとめて見られます。
+
 - [AK Piano](https://github.com/r-akasako/ak-piano)：無料のピアノ音源
 - [AK Vocal FX](https://github.com/r-akasako/ak-vocal-fx)：歌の仕上げに要るものを 1 画面にまとめた、無料のボーカル用エフェクト
 - [AK Reverb](https://github.com/r-akasako/ak-reverb)：歌と各楽器用のプリセットが 107 種類入った、無料のリバーブ
