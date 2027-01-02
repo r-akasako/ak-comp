@@ -73,6 +73,7 @@ Mac 版は、自動検査で動作を確かめていますが、実際の Mac �
 - [AK Reverb](https://github.com/r-akasako/ak-reverb)：歌と各楽器用のプリセットが 107 種類入った、無料のリバーブ
 - [AK Master](https://github.com/r-akasako/ak-master)：曲全体に入れるだけで、音を整えてちょうどいい音量にする、無料のマスタリング用エフェクト
 - [AK Crazy FX](https://github.com/r-akasako/ak-crazy-fx)：音をめちゃくちゃに変える飛び道具を 15 個集めた、無料のエフェクト集
+- [AK Pump](https://github.com/r-akasako/ak-pump)：曲のテンポに合わせて音量を動かし、ダンス曲のような「うねり」を付ける、無料のエフェクト
 
 ## 権利について
 
@@ -81,6 +82,5 @@ AK Comp は R.Akasako が制作した無料のソフトです。
 ロゴの文字は、書体 Outfit（Copyright 2021 The Outfit Project Authors、SIL Open Font License 1.1）をもとに作りました。
 
 このソフトは現状のまま提供します。使用したことで生じた損害について、制作者は責任を負いません。
-- [AK Pump](https://github.com/r-akasako/ak-pump)：曲のテンポに合わせて音量を動かし、ダンス曲のような「うねり」を付ける、無料のエフェクト
 
 VST は Steinberg Media Technologies GmbH の登録商標です。
